@@ -1,0 +1,17 @@
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\bin\Debug\net8.0-windows\GameCaro.exe
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\bin\Debug\net8.0-windows\GameCaro.deps.json
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\bin\Debug\net8.0-windows\GameCaro.runtimeconfig.json
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\bin\Debug\net8.0-windows\GameCaro.dll
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\bin\Debug\net8.0-windows\GameCaro.pdb
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.Form1.resources
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.Properties.Resources.resources
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.csproj.GenerateResource.cache
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.GeneratedMSBuildEditorConfig.editorconfig
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.AssemblyInfoInputs.cache
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.AssemblyInfo.cs
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.csproj.CoreCompileInputs.cache
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.dll
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\refint\GameCaro.dll
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.pdb
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\GameCaro.genruntimeconfig.cache
+D:\Lập trình mạng\GameCaro_TKG\GameCaro\obj\Debug\net8.0-windows\ref\GameCaro.dll
